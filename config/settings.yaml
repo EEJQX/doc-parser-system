@@ -1,0 +1,19 @@
+# config/settings.yaml
+# if mineru is used, please make sure MinerU environment is set up correctly：pdf-parser-system
+# if dots-ocr is used, please make sure DeepSeek-OCR environment is set up correctly：deepseek-ocr
+method: "dots-ocr"  # 可选: "mineru", "dots-ocr"
+
+mineru:
+  method: "auto"   # 可选: "auto", "ocr", "txt"
+  backend: "hybrid-auto-engine"  # 可选: pipeline|hybrid-auto-engine|hybrid-http-client|vlm-auto-engine|vlm-http-client
+  # lang: "auto"     # 如 "ch", "en", "fr" 等
+  device: "0" 
+  source: "local" 
+
+dots-ocr:
+  device: "0"
+  model_path: "/home/NAS/XJQ/LLM-OCR/pdf-parser-system/dots.ocr/weights/DotsOCR"
+
+
+output_dir: "/home/NAS/XJQ/LLM-OCR/data/output"
+input_dir: "/home/NAS/XJQ/LLM-OCR/data/imgs_random"
